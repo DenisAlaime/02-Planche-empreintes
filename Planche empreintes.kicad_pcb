@@ -114,7 +114,7 @@
 		)
 		(property "Value" "C_0402_HandSolder"
 			(at 0 1.16 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "be80a625-d331-48dd-a9b9-3887fd774af7")
 			(effects
 				(font
@@ -289,7 +289,7 @@
 	(footprint "ISI-IC:SOIC-20W_7.5x12.8mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "1165f038-ba9c-4e63-9b74-c9d38ee3ad86")
-		(at 244.8 122)
+		(at 246.95 122)
 		(descr "SOIC, 20 Pin (JEDEC MS-013AC, https://www.analog.com/media/en/package-pcb-resources/package/233848rw_20.pdf), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOIC SO")
 		(property "Reference" "REF**"
@@ -305,7 +305,7 @@
 		)
 		(property "Value" "SOIC-20W_7.5x12.8mm_P1.27mm"
 			(at 0 7.35 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "29dd4a00-0f7d-46ed-81db-fbce3afe60f4")
 			(effects
 				(font
@@ -704,7 +704,7 @@
 		)
 		(property "Value" "DIP-8_W7.62mm_LongPads"
 			(at 3.81 9.95 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "b1ebf070-539a-4e22-8eda-4a6131bc097b")
 			(effects
 				(font
@@ -1189,7 +1189,7 @@
 		)
 		(property "Value" "TO-92"
 			(at 1.27 2.79 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "41c8d922-1f91-4a85-99e6-381998179ef4")
 			(effects
 				(font
@@ -1654,7 +1654,7 @@
 		)
 		(property "Value" "CP_Elec_8x10.5"
 			(at 0 5.3 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "0cdc567a-6a66-4690-b9f2-5bb514b4ab95")
 			(effects
 				(font
@@ -2812,7 +2812,7 @@
 		)
 		(property "Value" "CP_Elec_6.3x7.7"
 			(at 0 4.35 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "a0cfd0e6-2aee-4866-93b1-323afca8ec3a")
 			(effects
 				(font
@@ -3466,6 +3466,421 @@
 			)
 		)
 	)
+	(footprint "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm_ThermalVias"
+		(layer "F.Cu")
+		(uuid "29eda77c-cd20-4c97-b3ca-c27e23454802")
+		(at 271.4 132)
+		(descr "SOIC, 8 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ada4898-1_4898-2.pdf#page=29), generated with kicad-footprint-generator ipc_gullwing_generator.py")
+		(tags "SOIC SO")
+		(property "Reference" "REF**"
+			(at 0 -3.4 0)
+			(layer "F.SilkS")
+			(uuid "02026123-80d8-4b28-b93e-2c41a2d961ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm_ThermalVias"
+			(at 0 3.4 0)
+			(layer "F.Fab")
+			(uuid "32950293-ac9d-4403-93ce-427a166c7d63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae0e792c-c398-4745-9382-3c11585ef5d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "330442a2-0f63-437c-b004-58bfcb530934")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(fp_line
+			(start 0 -2.56)
+			(end -1.95 -2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bafa6211-7bce-41f6-a9d0-28a7e932ad36")
+		)
+		(fp_line
+			(start 0 -2.56)
+			(end 1.95 -2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7c8974c5-d32e-4e6b-b593-1f0ad434a856")
+		)
+		(fp_line
+			(start 0 2.56)
+			(end -1.95 2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b55f3864-03b8-4d2e-8ea3-0529ed179072")
+		)
+		(fp_line
+			(start 0 2.56)
+			(end 1.95 2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "686f215b-359d-4001-b773-c8b403e1787a")
+		)
+		(fp_poly
+			(pts
+				(xy -2.7 -2.465) (xy -2.94 -2.795) (xy -2.46 -2.795)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "93335e4d-c5a8-402f-a7c3-ee34e2cda1a3")
+		)
+		(fp_line
+			(start -3.7 -2.46)
+			(end -2.2 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ba079c04-64a3-4557-b101-a80513903eb2")
+		)
+		(fp_line
+			(start -3.7 2.46)
+			(end -3.7 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f1e6ad5b-c745-4e7a-90e5-6cd444f61b51")
+		)
+		(fp_line
+			(start -2.2 -2.7)
+			(end 2.2 -2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "11413ee0-ccc4-4d79-8767-55d5c9829a80")
+		)
+		(fp_line
+			(start -2.2 -2.46)
+			(end -2.2 -2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ba5f71b7-078f-4091-ac4b-640a9592993a")
+		)
+		(fp_line
+			(start -2.2 2.46)
+			(end -3.7 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c6dd6a45-f82f-4b37-b95d-d4c2396f5386")
+		)
+		(fp_line
+			(start -2.2 2.7)
+			(end -2.2 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "53cc4edb-ea94-4645-9f74-02c653fc016e")
+		)
+		(fp_line
+			(start 2.2 -2.7)
+			(end 2.2 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b431bed9-dc7d-4f4e-9397-068ca80322a5")
+		)
+		(fp_line
+			(start 2.2 -2.46)
+			(end 3.7 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "77a26333-1b5d-4c98-ba47-3c36e4fc1adf")
+		)
+		(fp_line
+			(start 2.2 2.46)
+			(end 2.2 2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9cba39b2-ead2-4cc8-8fc1-5f328dbc43a8")
+		)
+		(fp_line
+			(start 2.2 2.7)
+			(end -2.2 2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7999631b-0fa9-42f9-855e-1f0b8a592051")
+		)
+		(fp_line
+			(start 3.7 -2.46)
+			(end 3.7 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c6386334-6605-497d-a9b7-8c679df70cb3")
+		)
+		(fp_line
+			(start 3.7 2.46)
+			(end 2.2 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d4a43219-4cb6-4fb9-afb6-bfb2a811cb93")
+		)
+		(fp_poly
+			(pts
+				(xy -1.95 -1.475) (xy -1.95 2.45) (xy 1.95 2.45) (xy 1.95 -2.45) (xy -0.975 -2.45)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "0e78532a-bc29-405a-9bd8-63db7bfd0b4e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d68df464-0794-4a07-ada5-6576bf9e8546")
+			(effects
+				(font
+					(size 0.98 0.98)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.57 -0.75)
+			(size 0.96 1.25)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "92b822d2-b19f-4d8f-bb49-58a4ac0d4936")
+		)
+		(pad "" smd roundrect
+			(at -0.57 0.75)
+			(size 0.96 1.25)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "ac09ba00-9f93-4d52-9d96-8345dcbb4ca0")
+		)
+		(pad "" smd roundrect
+			(at 0.57 -0.75)
+			(size 0.96 1.25)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "4457c039-2327-4d95-b342-c3411ea059b2")
+		)
+		(pad "" smd roundrect
+			(at 0.57 0.75)
+			(size 0.96 1.25)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "c09d9a91-0517-431b-a876-395ee30b349e")
+		)
+		(pad "1" smd roundrect
+			(at -2.475 -1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "4723dfa4-9b7a-4e0a-8b81-df233f52c3af")
+		)
+		(pad "2" smd roundrect
+			(at -2.475 -0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "c62dba5a-0abe-444e-a0f0-a3e88ac7bc86")
+		)
+		(pad "3" smd roundrect
+			(at -2.475 0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "cceef32b-a2c9-4083-8d94-1efa1a5cf08b")
+		)
+		(pad "4" smd roundrect
+			(at -2.475 1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "c7f23047-7575-4995-b97a-5b2b6de4b927")
+		)
+		(pad "5" smd roundrect
+			(at 2.475 1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "f520d656-e519-42c3-a435-d4dd0f182a96")
+		)
+		(pad "6" smd roundrect
+			(at 2.475 0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "91d7bff0-b943-4fdc-9156-5b6d73e5f3e5")
+		)
+		(pad "7" smd roundrect
+			(at 2.475 -0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "7d9e6646-0c8e-4270-bfcf-9cfab225dfbb")
+		)
+		(pad "8" smd roundrect
+			(at 2.475 -1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "fb1bebc9-ad1e-43e0-b292-7d7b4e5b535c")
+		)
+		(pad "9" thru_hole circle
+			(at -0.65 -1)
+			(size 0.5 0.5)
+			(drill 0.2)
+			(property pad_prop_heatsink)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(uuid "6a2fbf99-f084-41bb-a34f-0e4f01421d75")
+		)
+		(pad "9" thru_hole circle
+			(at -0.65 0)
+			(size 0.5 0.5)
+			(drill 0.2)
+			(property pad_prop_heatsink)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(uuid "d932b54b-5f49-4843-92b9-be9e9cbf3092")
+		)
+		(pad "9" thru_hole circle
+			(at -0.65 1)
+			(size 0.5 0.5)
+			(drill 0.2)
+			(property pad_prop_heatsink)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(uuid "fdb30de7-df2e-4542-8282-f1280c11fba4")
+		)
+		(pad "9" smd rect
+			(at 0 0)
+			(size 1.8 2.5)
+			(property pad_prop_heatsink)
+			(layers "B.Cu")
+			(zone_connect 2)
+			(uuid "b627dac2-ae63-4d87-a06e-27238a1acb38")
+		)
+		(pad "9" smd rect
+			(at 0 0)
+			(size 2.29 3)
+			(property pad_prop_heatsink)
+			(layers "F.Cu" "F.Mask")
+			(zone_connect 2)
+			(uuid "eee41575-f72e-44fc-8de4-96e794c4604a")
+		)
+		(pad "9" thru_hole circle
+			(at 0.65 -1)
+			(size 0.5 0.5)
+			(drill 0.2)
+			(property pad_prop_heatsink)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(uuid "7d210156-e04f-4c66-b1d4-734d03787d6d")
+		)
+		(pad "9" thru_hole circle
+			(at 0.65 0)
+			(size 0.5 0.5)
+			(drill 0.2)
+			(property pad_prop_heatsink)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(uuid "1d61eb57-7249-4733-91f0-42efc31fab04")
+		)
+		(pad "9" thru_hole circle
+			(at 0.65 1)
+			(size 0.5 0.5)
+			(drill 0.2)
+			(property pad_prop_heatsink)
+			(layers "*.Cu")
+			(remove_unused_layers no)
+			(uuid "5ec4345a-2326-4de6-8e98-9ea52850b0a9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "ISI-Diodes:D_SMC_Handsoldering"
 		(layer "F.Cu")
 		(uuid "2ae05007-d426-41e0-aa75-5bb02e69f685")
@@ -3951,7 +4366,7 @@
 		)
 		(property "Value" "SOT-416_SC-75_SOT-523_HandSolder"
 			(at 0 2.25 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "5a5e677e-988c-4dd0-9752-2d1fc721cf77")
 			(effects
 				(font
@@ -4192,7 +4607,7 @@
 		)
 		(property "Value" "SOT-323_SC-70_Handsoldering"
 			(at 0 2.05 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "99b556b3-e606-4d84-9f19-d809012ccf6e")
 			(effects
 				(font
@@ -4434,7 +4849,7 @@
 		)
 		(property "Value" "D_SOD-323_HandSoldering"
 			(at 0.1 1.9 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "d302d1ee-35d7-402e-93e5-e68d6327e32c")
 			(effects
 				(font
@@ -4697,7 +5112,7 @@
 		)
 		(property "Value" "SOT-416"
 			(at 0 2.25 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "96d453ac-072d-483c-a251-1db4f2db4bd5")
 			(effects
 				(font
@@ -5251,7 +5666,7 @@
 		)
 		(property "Value" "TO-220-3_Vertical"
 			(at 2.54 2.5 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "0e2fcee5-b256-421f-bf83-3ec9e994b253")
 			(effects
 				(font
@@ -5818,7 +6233,7 @@
 		(property "Value" "TPS56837HARPAR"
 			(at 0 0 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "94206e1d-bd4e-4801-8cd3-89f0197f7cd8")
 			(effects
 				(font
@@ -7030,7 +7445,7 @@
 		)
 		(property "Value" "WE-TVS_DFN1210-6L"
 			(at 0 1.4952 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "42a00076-f7ac-4104-9c0a-207709cba5b2")
 			(effects
 				(font
@@ -7386,7 +7801,7 @@
 		)
 		(property "Value" "CP_EIA-7132-28_AVX-C_Pad2.72x3.50mm_HandSolder"
 			(at 0 2.7 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "5cc9b441-56e0-481f-85a5-9579b07177ae")
 			(effects
 				(font
@@ -7599,7 +8014,7 @@
 		)
 		(property "Value" "Infineon_PG-DSO-8-27_3.9x4.9mm_EP2.65x3mm"
 			(at 0 3.4 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "2cdb3fa1-60e4-4be1-ba0a-7e154ce1eb9e")
 			(effects
 				(font
@@ -7896,7 +8311,7 @@
 	(footprint "ISI-IC:SOIC127P600X170-9NLongThermal_Pad"
 		(layer "F.Cu")
 		(uuid "4da27cd7-1ef2-484f-a5cd-9913d264aeb6")
-		(at 243.6 135.2)
+		(at 253.3 134.9)
 		(descr "SO-8")
 		(tags "Power Supply")
 		(property "Reference" "PS**"
@@ -7911,9 +8326,8 @@
 			)
 		)
 		(property "Value" "SOIC127P600X170-9NLongThermal_Pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
+			(at 0.5 2.9 0)
+			(layer "User.1")
 			(uuid "9a6dcf29-678a-44a8-84e9-ab549693700b")
 			(effects
 				(font
@@ -8405,7 +8819,7 @@
 		)
 		(property "Value" "JST_XH_B4B-XH-AM_1x04_P2.50mm_Long_Vertical"
 			(at 3.75 4.6 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "bf01053b-75f3-4450-ae57-fb971007d506")
 			(effects
 				(font
@@ -8863,7 +9277,7 @@
 		)
 		(property "Value" "D_SMC"
 			(at 0 4.2 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "b479645c-1db4-48b9-b123-e5a7778bfa08")
 			(effects
 				(font
@@ -9126,7 +9540,7 @@
 		)
 		(property "Value" "CP_EIA-3528-12_Kemet-T_Pad1.50x2.35mm_HandSolder"
 			(at 0 2.35 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "b876ae56-afd2-4fec-b3c9-beccfcbf15f4")
 			(effects
 				(font
@@ -9339,7 +9753,7 @@
 		)
 		(property "Value" "CP_Elec_10x10.5"
 			(at 0 6.3 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "90c0caea-8db5-4e47-8aa0-10806f168ff9")
 			(effects
 				(font
@@ -9763,7 +10177,7 @@
 		)
 		(property "Value" "LED_D5.0mm"
 			(at 1.27 3.96 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "43ab62d9-24f0-407a-9465-c4bb2eee2be1")
 			(effects
 				(font
@@ -11293,7 +11707,7 @@
 		)
 		(property "Value" "SOT-666"
 			(at 0 1.75 180)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "c13a394b-4e6d-494c-b47b-2cd9f360d4d8")
 			(effects
 				(font
@@ -11546,7 +11960,7 @@
 		)
 		(property "Value" "LED_D3.0mm"
 			(at 1.27 2.96 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "a3632a89-96ca-448f-8061-6c7cabf38f9c")
 			(effects
 				(font
@@ -11734,7 +12148,7 @@
 		)
 		(property "Value" "TO-92_Inline"
 			(at 1.27 2.79 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "c1c87f32-2a91-4118-a862-6f08ae5aa31d")
 			(effects
 				(font
@@ -12187,7 +12601,7 @@
 		)
 		(property "Value" "CP_Elec_4x4.5"
 			(at 0 3.2 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "a951b0a6-c5dd-4c1c-9b52-0a08f2858f28")
 			(effects
 				(font
@@ -12884,7 +13298,7 @@
 		)
 		(property "Value" "CP_EIA-7343-43_Kemet-X_Pad2.25x2.55mm_HandSolder"
 			(at 0 3.1 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "f609b0ad-3e83-4055-a2de-bbab2a5f8443")
 			(effects
 				(font
@@ -13097,7 +13511,7 @@
 		)
 		(property "Value" "D_SMB"
 			(at 0 3.1 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "cca76a08-b2bb-4346-8f55-43ced96ddf25")
 			(effects
 				(font
@@ -13360,7 +13774,7 @@
 		)
 		(property "Value" "TSSOP-16_4.4x5mm_P0.65mm"
 			(at 0 3.45 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "01813f0a-1f39-4aa4-8e26-3ab2660b97c8")
 			(effects
 				(font
@@ -13693,7 +14107,7 @@
 		)
 		(property "Value" "D_SMA"
 			(at 0 2.6 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "893e0bb8-cc16-45ff-a4d4-0ba87877738c")
 			(effects
 				(font
@@ -13956,7 +14370,7 @@
 		)
 		(property "Value" "CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder"
 			(at 0 2.35 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "6799ab14-2369-4bf8-addc-176778eff7f6")
 			(effects
 				(font
@@ -14478,7 +14892,7 @@
 		)
 		(property "Value" "D_SMA_Handsoldering"
 			(at 0 2.6 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "3dd03f2c-22e3-4970-95bb-f40c60fdcce7")
 			(effects
 				(font
@@ -15012,7 +15426,7 @@
 		)
 		(property "Value" "CP_EIA-6032-28_Kemet-C_Pad2.25x2.35mm_HandSolder"
 			(at 0 2.55 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "cf2d7d46-5647-48ca-8eea-f4772dcba78e")
 			(effects
 				(font
@@ -15225,7 +15639,7 @@
 		)
 		(property "Value" "SOT-23-3"
 			(at 0 2.4 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "1f4ce132-b3ea-40a6-80bd-dc5253bb4465")
 			(effects
 				(font
@@ -15467,7 +15881,7 @@
 		)
 		(property "Value" "CP_Radial_D7.5mm_P2.50mm"
 			(at 1.25 5 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "1abf8b84-ada1-47e8-90cf-5af1790b6ff9")
 			(effects
 				(font
@@ -17483,7 +17897,7 @@
 		)
 		(property "Value" "CP_Elec_6.3x5.4"
 			(at 0 4.35 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "33b1c4f4-3ba0-4a19-8bf0-78d73f0218f1")
 			(effects
 				(font
@@ -17907,7 +18321,7 @@
 		)
 		(property "Value" "MSOP-10_3x3mm_P0.5mm"
 			(at 0 2.6 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "a93d8a4a-0c3e-43c8-8c32-d15d7e8ed93d")
 			(effects
 				(font
@@ -19153,7 +19567,7 @@
 		)
 		(property "Value" "JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 3 4 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "477dc5dd-a47e-495a-b372-fac3fb9bbdd6")
 			(effects
 				(font
@@ -20032,7 +20446,7 @@
 		)
 		(property "Value" "D_SOD-323"
 			(at 0.1 1.9 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "637a3aad-f94f-4889-8e45-f59ba9c2756d")
 			(effects
 				(font
@@ -20470,7 +20884,7 @@
 	(footprint "ISI-IC:TQFP-48_7x7mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "c0223bb7-1fed-43c7-ba67-8b42d3cc3690")
-		(at 242 87.6)
+		(at 248.6375 87.6)
 		(descr "TQFP, 48 Pin (JEDEC MS-026 variation ABC, 1.00mm body thickness, https://www.jedec.org/document_search?search_api_views_fulltext=MS-026, https://ww1.microchip.com/downloads/en/PackagingSpec/00000049BZ.pdf#page=666), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "TQFP QFP P48GA-50-HAA-2 pkg_3304 PTQP0048KC-A C48-11 PFB0048A")
 		(property "Reference" "REF**"
@@ -20485,8 +20899,8 @@
 			)
 		)
 		(property "Value" "TQFP-48_7x7mm_P0.5mm"
-			(at 0 5.85 0)
-			(layer "F.Fab")
+			(at 0.8 -7.8 0)
+			(layer "User.1")
 			(uuid "a91146ed-b1fc-42c2-b5ef-1f5fb720e944")
 			(effects
 				(font
@@ -21203,7 +21617,7 @@
 		)
 		(property "Value" "SOT-323_SC-70"
 			(at -0.05 2.05 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "a5759cf0-1660-4b35-b7d7-b054a70e508f")
 			(effects
 				(font
@@ -21638,7 +22052,7 @@
 		)
 		(property "Value" "CP_EIA-7260-38_AVX-R_Pad2.68x6.30mm_HandSolder"
 			(at 0 4.1 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "973b933b-5570-4497-9408-51bae778b73e")
 			(effects
 				(font
@@ -21851,7 +22265,7 @@
 		)
 		(property "Value" "CP_Radial_D5.0mm_P2.50mm"
 			(at 1.25 3.75 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "09b5dcab-db9c-44a0-a549-a72097439535")
 			(effects
 				(font
@@ -23198,7 +23612,7 @@
 		)
 		(property "Value" "MSOP-8_3x3mm_P0.65mm"
 			(at 0 2.45 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "dc2899e2-f6b2-46b5-b67f-246bde42994a")
 			(effects
 				(font
@@ -23475,7 +23889,7 @@
 		)
 		(property "Value" "CP_EIA-7361-438_AVX-U_Pad2.18x3.30mm_HandSolder"
 			(at 0 4 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "bec76b08-46fb-4c97-bc5d-dd5a98081619")
 			(effects
 				(font
@@ -24025,7 +24439,7 @@
 		)
 		(property "Value" "CP_Elec_5x5.4"
 			(at 0 3.7 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "4d5db295-667d-4fbb-8968-842f0b2555e8")
 			(effects
 				(font
@@ -24449,7 +24863,7 @@
 		)
 		(property "Value" "BAV99"
 			(at 0 2.4 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "3f5706d5-2e33-4888-8e94-50b3a55bbc22")
 			(effects
 				(font
@@ -24744,7 +25158,7 @@
 		)
 		(property "Value" "CP_EIA-7360-38_Kemet-E_Pad2.25x4.25mm_HandSolder"
 			(at 0 3.95 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "7e0bb7ec-1ac2-4ad9-9472-a17e97533879")
 			(effects
 				(font
@@ -24957,7 +25371,7 @@
 		)
 		(property "Value" "HVQFN-40-1EP_6x6mm_P0.5mm_EP4.1x4.1mm_ThermalVias"
 			(at 0 4.33 0)
-			(layer "F.Fab")
+			(layer "User.1")
 			(uuid "3d4207f4-3b69-47c3-9814-e6a4318a1f10")
 			(effects
 				(font
